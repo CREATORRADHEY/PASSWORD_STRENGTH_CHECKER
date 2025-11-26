@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker & Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔐 Password Tool</h1>
+            <p class="subtitle">Check strength & generate secure passwords</p>
+        </header>
+
+        <main>
+            <section class="checker-section">
+                <h2>Check Password Strength</h2>
+                <div class="input-group">
+                    <input type="password" id="passwordInput" placeholder="Enter your password">
+                    <button class="toggle-btn" id="togglePassword">👁️</button>
+                </div>
+                <div class="strength-meter">
+                    <div class="strength-bar" id="strengthBar"></div>
+                </div>
+                <div class="strength-text" id="strengthText"></div>
+                <div class="feedback" id="feedback"></div>
+            </section>
+
+            <section class="generator-section">
+                <h2>Generate Secure Password</h2>
+                <div class="options">
+                    <label>
+                        <input type="checkbox" id="includeUppercase" checked>
+                        Uppercase (A-Z)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="includeLowercase" checked>
+                        Lowercase (a-z)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="includeNumbers" checked>
+                        Numbers (0-9)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="includeSymbols" checked>
+                        Symbols (!@#$%)
+                    </label>
+                </div>
+                <div class="length-control">
+                    <label for="passwordLength">Length: <span id="lengthValue">16</span></label>
+                    <input type="range" id="passwordLength" min="8" max="32" value="16">
+                </div>
+                <button class="generate-btn" id="generateBtn">Generate Password</button>
+                <div class="generated-password" id="generatedPassword"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>All processing happens locally in your browser. No data is sent to any server.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
